@@ -3,11 +3,10 @@
   "name": "backend",
   "main": "src/index.ts",
   "compatibility_date": "2026-04-26",
-  // "compatibility_flags": [
-  //   "nodejs_compat"
-  // ]
+  "compatibility_flags": ["nodejs_compat"],
   "vars": {
-    "DATABASE_URL": "prisma://accelerate.prisma-data.net/?api_key=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqd3RfaWQiOjEsInNlY3VyZV9rZXkiOiJza185d2NlR1hRcTNzMV9lWlBVSzgtZ0UiLCJhcGlfa2V5IjoiMDFLUTZERzdIV05SUzcyTkdRNUJIR1lKS0UiLCJ0ZW5hbnRfaWQiOiIzYmNjYjNiZDRlZDIyNTlkNDAyM2IyYjA2ZjYwOWRiMDgzZTVjMWYyMWY2YmEwMmRhZDg5NDllYzA5MTU2MTZhIiwiaW50ZXJuYWxfc2VjcmV0IjoiOWVhNzNlZDQtMjUwZC00ZWMyLWJhYzgtYjIyYjQ1NjFjMzk2In0.MxmpBJrHh7sQmve1g4n8iQhu8NfoNzSPlKkrtPfh5JY"
+    "DATABASE_URL": "prisma+postgres://accelerate.prisma-data.net/?api_key=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqd3RfaWQiOjEsInNlY3VyZV9rZXkiOiJza19wSHR6RmpuVWEtZ2N6VDZTTjhKMFgiLCJhcGlfa2V5IjoiMDFLUVQxQUFURjBGWFE3VjlSWDBZVDRDMDIiLCJ0ZW5hbnRfaWQiOiI4OTZhMzU4ZThlOGM4Y2JhMjdlZTY5NjAyOTIzZGFhZjYxNWNmMGUwMmM2YWNlODgzOThhMTZkZjQwMDRkN2Y0IiwiaW50ZXJuYWxfc2VjcmV0IjoiY2FmNjg0NDktZWZhZi00NDllLTk4ZTAtOTViY2U0ODFhNTA1In0.7MFMvnhqzemSpwvpn9vYlEosGDEnP-TrEU20dPAhjew",
+    "JWT_SECRET": "fdlke334j_fdslk34"
   }
   // "kv_namespaces": [
   //   {
